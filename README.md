@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <strong>СКФУ · Программная инженерия</strong><br>
+  Диплом бакалавра · 1-й курс магистратуры
+</p>
+
+<p align="center">
   <img src="assets/stack.svg" width="422" alt="Rust · Python · Linux · ROS">
 </p>
 
