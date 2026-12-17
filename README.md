@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/super_gif_light.gif" width="100%" alt="Замок в горах на закате">
+  <img src="assets/landscape-full.gif" width="100%" alt="Замок в горах на закате">
 </p>
 
 <p align="center">
