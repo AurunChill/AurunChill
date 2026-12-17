@@ -1,20 +1,11 @@
-# Привет, я Миша 👋
+<p align="center">
+  <img src="assets/super_gif.gif" width="100%" alt="Замок в горах на закате">
+</p>
 
-Здесь собраны мои эксперименты с играми, ИИ и робототехникой.
+<p align="center">
+  <img src="assets/stack.svg" width="422" alt="Rust · Python · Linux · ROS">
+</p>
 
-**[Аэробот 2025](https://github.com/AurunChill/Aerobot2025)** · ROS 2, PX4, Gazebo<br>
-Три испытания для дрона в симуляторе — [поиск QR-кодов](https://github.com/AurunChill/Aerobot2025/tree/task_1), [поиск объектов](https://github.com/AurunChill/Aerobot2025/tree/task_2) и [полёт по линии](https://github.com/AurunChill/Aerobot2025/tree/task_3).
-
-**[Wood Stories](https://github.com/AurunChill/wood_stories)** · Godot, Python, FastAPI<br>
-Игрок придумывает завязку, языковая модель пишет диалоги и действия, а персонажи разыгрывают сцену.
-
-**[Game Library](https://github.com/AurunChill/game_lib_django)** · Python, Django<br>
-Библиотека видеоигр, где можно собрать избранное и опубликовать собственную игру.
-
-### Чем горжусь
-
-Вошёл в тройку победителей симуляционного этапа «Аэробота» в 2025 году и выиграл грант VII волны конкурса «Студенческий стартап».
-
----
-
-[Telegram](https://t.me/AurunChill)　·　[Почта](mailto:aurunchill@yandex.ru)
+<p align="center">
+  <img src="assets/activity.svg" width="760" alt="Активность на GitHub за год и по дням недели">
+</p>
